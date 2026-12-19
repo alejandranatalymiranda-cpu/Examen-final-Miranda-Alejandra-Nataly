@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** [[Mi presentacion](https://gamma.app/docs/La-propuesta-Selva-3D2N-es-rentable-antes-de-llegar-al-promedio-d-7lzk9wozspmdc12)]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
