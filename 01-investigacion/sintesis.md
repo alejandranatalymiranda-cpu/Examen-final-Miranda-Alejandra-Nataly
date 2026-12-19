@@ -7,3 +7,4 @@
 2. Pedile que te entregue la síntesis como archivo **.docx**.
 3. Subí el archivo a la carpeta `01-investigacion` **únicamente** (a esta misma carpeta).
 [[enlace NOTBOOK](https://notebook.google.com/notebook/64051422-cd8b-4d32-8139-fb270bad2af9)]
+
